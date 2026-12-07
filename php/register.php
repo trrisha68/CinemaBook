@@ -32,8 +32,7 @@ if (isset($_POST['btn'])) {
 
         $check_result = mysqli_stmt_get_result($stmt);
 
-        if (mysqli_num_rows($check_result) > 0) {
-
+        if (mysqli_num_rows($check_result) > 0){
             $error = "This email is already registered.";
         } 
         else{
