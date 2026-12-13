@@ -58,14 +58,14 @@ if (isset($_POST['btn'])) {
                     $mail->Host = 'smtp.gmail.com';
                     $mail->SMTPAuth = true;
 
-                    $mail->Username = 'hey.trisha.dev@gmail.com';
-                    $mail->Password = 'qvcg hpve rlay tmjf';
+                    $mail->Username = 'demo@example.com';
+                    $mail->Password = '';   //enter your password
 
                     $mail->SMTPSecure = 'tls';
                     $mail->Port = 587;
 
                     $mail->setFrom(
-                        'hey.trisha.dev@gmail.com',
+                        'demo@example.com',
                         'CinemaBook'
                     );
 
