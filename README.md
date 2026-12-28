@@ -58,3 +58,7 @@ This project was created as a learning project to practice PHP, MySQL, authentic
 ## 👩‍💻 Author
 
 Trisha
+
+## Deployment
+
+<a href="https://cinemabook.free.nf">Click Here!</a>
